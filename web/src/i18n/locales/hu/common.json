@@ -1,0 +1,938 @@
+{
+  "nav": {
+    "dashboard": "Áttekintés",
+    "statistics": "Statisztika",
+    "search": "Keresés",
+    "crossSeed": "Cross-seed",
+    "automations": "Automatizálások",
+    "transfers": "Átvitelek",
+    "transfersQueued_one": "{{count}} elem fut vagy várakozik",
+    "transfersQueued_other": "{{count}} elem fut vagy várakozik",
+    "backups": "Biztonsági mentések",
+    "rss": "RSS",
+    "settings": "Beállítások",
+    "logs": "Naplók",
+    "instances": "Példányok",
+    "generalSettings": "Általános beállítások",
+    "manageInstances": "Példányok kezelése",
+    "appearance": "Megjelenés",
+    "backToSite": "Vissza a getqui.com oldalra",
+    "docs": "Dokumentáció",
+    "searchIndexersFailing_one": "{{count}} indexelő megbukott az utolsó teszten",
+    "searchIndexersFailing_other": "{{count}} indexelő megbukott az utolsó teszten",
+    "backupsFailing_one": "{{count}} példánynál sikertelen a biztonsági mentés",
+    "backupsFailing_other": "{{count}} példánynál sikertelen a biztonsági mentés",
+    "automationsFailing_one": "{{count}} sikertelen művelet az elmúlt 24 órában",
+    "automationsFailing_other": "{{count}} sikertelen művelet az elmúlt 24 órában",
+    "rssFeedsFailing_one": "{{count}} hírcsatorna frissítése nem sikerült",
+    "rssFeedsFailing_other": "{{count}} hírcsatorna frissítése nem sikerült"
+  },
+  "pages": {
+    "search": {
+      "title": "Keresés az indexelőkben",
+      "description": "Keress az indexelőidben, és add hozzá a release-t a qBittorrenthez."
+    },
+    "crossSeed": {
+      "description": "Kompatibilis torrentek azonosítása és automatikus cross-seed a példányaid között."
+    },
+    "automations": {
+      "description": "A qui által kezelt, példányszintű automatizálási szolgáltatások."
+    },
+    "transfers": {
+      "description": "Kövesd, mit mozgat a qui a példányok között, és mit osztasz meg másokkal."
+    },
+    "backups": {
+      "description": "Torrentmentések kezelése a példányaidhoz"
+    },
+    "rss": {
+      "description": "A qBittorrent saját RSS-hírcsatornáinak és automatikus letöltési szabályainak kezelése"
+    },
+    "settings": {
+      "description": "Az alkalmazás beállításainak és biztonságának kezelése"
+    }
+  },
+  "sidebar": {
+    "instances": "Példányok",
+    "allInstancesDisabled": "Minden példány le van tiltva",
+    "noInstancesConfigured": "Nincs beállított példány",
+    "logout": "Kijelentkezés",
+    "version": "Verzió: {{version}}",
+    "language": "Nyelv",
+    "viewOnGitHub": "Megnyitás a GitHubon",
+    "rssRunning": "A cross-seed RSS fut",
+    "rssEnabled": "A cross-seed RSS engedélyezve",
+    "scanRunning": "Vizsgálat fut",
+    "collapseToIcons": "Összecsukás ikonokra",
+    "expandSidebar": "Oldalsáv kibontása",
+    "hideSidebar": "Oldalsáv elrejtése",
+    "showSidebar": "Oldalsáv megjelenítése",
+    "keepOpen": "Oldalsáv nyitva tartása",
+    "menu": "Menü",
+    "addInstance": "Példány hozzáadása…",
+    "enableInstance": "Példány engedélyezése"
+  },
+  "problemReports": {
+    "reportProblem": "Hiba bejelentése",
+    "reportThis": "Ennek bejelentése",
+    "subtitle": "A bejelentésed a qui fejlesztőihez kerül.",
+    "whatHappened": "Mi történt?",
+    "systemBrowser": "Rendszer és böngésző",
+    "selected": "{{selected}} / {{total}} kiválasztva",
+    "preview": "Előnézet",
+    "previewTitle": "Bejelentés előnézete",
+    "previewNote": "Csak a kiválasztott részletek",
+    "overlap": "A naplókban az általad kihagyott részekből is lehetnek adatok.",
+    "nothingSent": "Semmi nem hagyja el a quit, amíg el nem küldöd a bejelentést.",
+    "lines_one": "{{count}} sor",
+    "lines_other": "{{count}} sor",
+    "entries_one": "{{count}} bejegyzés",
+    "entries_other": "{{count}} bejegyzés",
+    "textLabel": "A bejelentésed",
+    "browserError": "Böngészőhiba",
+    "recentErrors": "Friss böngészőfigyelmeztetések és -hibák",
+    "image": {
+      "hint": "Illessz be, húzz ide vagy válassz egy PNG, JPEG vagy WebP képet.",
+      "pick": "Kép kiválasztása",
+      "replace": "Csere",
+      "remove": "Eltávolítás",
+      "reading": "Kép előkészítése…",
+      "preview": "Az elküldendő kép",
+      "secrets": "A qui eltávolítja a kép metaadatait, de a képen látható titkokat nem. Küldés előtt ellenőrizd a képet.",
+      "errors": {
+        "unsupported": "Válassz PNG, JPEG vagy WebP képet.",
+        "unreadable": "A qui nem tudta beolvasni ezt a képet.",
+        "tooLarge": "A kép nagyobb 10 MB-nál."
+      },
+      "signInFirst": "Kép csatolásához jelentkezz be"
+    },
+    "subject": {
+      "notice": "Rendszerértesítés",
+      "search": "Cross-seed keresés ehhez: {{name}}",
+      "searchSummary": "Találatok: {{results}}, egyezések: {{matches}}",
+      "lookupSummary": "RED/OPS lekérdezések: {{lookups}}"
+    },
+    "breakdown": {
+      "title": "Keresés részletei",
+      "note": "A fenti keresésből, okonként legfeljebb 5 elutasított release névvel."
+    },
+    "placeholders": {
+      "menu": "Mi történt, és mire számítottál?",
+      "notice": "Mit csináltál, amikor ez történt?",
+      "search": "Melyik egyezésre számítottál, és melyik indexelőn?"
+    },
+    "details": "Részletek",
+    "view": "Megtekintés",
+    "whatGetsSent": "Mit küld el a rendszer",
+    "factsFailed": "Nem sikerült betölteni a bejelentés részleteit: {{message}}",
+    "facts": {
+      "version": "Verzió",
+      "system": "Rendszer",
+      "appContainer": "Konténerben",
+      "database": "Adatbázis",
+      "logLevel": "Naplózási szint",
+      "started": "Elindítva",
+      "experimentalFeatures": "Kísérleti",
+      "instance": "{{number}}. példány",
+      "versions": "qBittorrent {{qbittorrent}}, libtorrent {{libtorrent}}",
+      "unknownVersion": "ismeretlen",
+      "states": {
+        "connected": "Kapcsolódva",
+        "offline": "Offline",
+        "disabled": "Letiltva"
+      },
+      "torrentCount_one": "{{count}} torrent",
+      "torrentCount_other": "{{count}} torrent",
+      "matchPolicy": "Egyeztetési szabály",
+      "sizeTolerance": "Mérettűrés: {{percent}}%",
+      "searchScope": "Keresési kör",
+      "scopeCounts": "Indexelők: {{indexers}}, RED/OPS oldalak: {{sites}}",
+      "skipped": "kihagyva",
+      "gazelleOff": "nem lett lekérdezve: a RED/OPS ki van kapcsolva",
+      "gazelleNoKey": "nem lett lekérdezve: nincs API-kulcs",
+      "policy": {
+        "titleRescue": "Eltérő címek megmentése",
+        "individualEpisodes": "Egyes epizódok keresése",
+        "allowMissingCandidateGroup": "Egyezés release csoport nélkül is",
+        "skipSizeCheck": "Méretellenőrzés kihagyása",
+        "skipRepackCompare": "REPACK/PROPER eltérések figyelmen kívül hagyása",
+        "simplifyHdrCompare": "Egyszerűsített HDR-egyeztetés",
+        "simplifyWebCompare": "Egyszerűsített WEB-forrás egyeztetés",
+        "skipYearCompare": "Évszám eltéréseinek figyelmen kívül hagyása"
+      },
+      "page": "Oldal",
+      "browser": "Böngésző",
+      "screen": "{{width}} × {{height}}, képpontarány: {{ratio}}",
+      "failedRequests": "Sikertelen kérések",
+      "failedCount_one": "{{count}} ebben a munkamenetben",
+      "failedCount_other": "{{count}} ebben a munkamenetben",
+      "noAnswer": "nincs válasz",
+      "none": "Nincs"
+    },
+    "logs": {
+      "title": "Szervernaplók",
+      "scopeLabel": "Mely naplósorok kerüljenek bele",
+      "scopes": {
+        "warnings": "Figyelmeztetések és hibák",
+        "all": "Minden friss sor",
+        "none": "Kihagyás"
+      },
+      "notes": {
+        "warnings_one": "{{count}} friss figyelmeztetés vagy hiba. A qui eltávolítja az általa tárolt jelszavakat, kulcsokat és címeket, valamint a kulcsnak látszó szövegeket.",
+        "warnings_other": "{{count}} friss figyelmeztetés és hiba. A qui eltávolítja az általa tárolt jelszavakat, kulcsokat és címeket, valamint a kulcsnak látszó szövegeket.",
+        "all_one": "{{count}} friss sor {{level}} naplózási szinten. A qui eltávolítja az általa tárolt jelszavakat, kulcsokat és címeket, valamint a kulcsnak látszó szövegeket.",
+        "all_other": "{{count}} friss sor {{level}} naplózási szinten. A qui eltávolítja az általa tárolt jelszavakat, kulcsokat és címeket, valamint a kulcsnak látszó szövegeket."
+      },
+      "empty": "Nincsenek naplósorok.",
+      "debugMissing": "A naplózási szint {{level}}, ezért a qui nem rögzít debug sorokat. Ha szeretnéd, hogy benne legyenek, állítsd a naplózási szintet DEBUG-ra a Beállítások > Naplók menüben, idézd elő újra a hibát, majd küldd el ismét a bejelentést.",
+      "debugMissingSearch": "A naplózási szint {{level}}, ezért a qui nem rögzít debug sorokat erről a keresésről. Állítsd a naplózási szintet DEBUG-ra a Beállítások > Naplók menüben, keress újra, majd jelentsd a keresést."
+    },
+    "privacy": {
+      "anonymous": "Névtelen: nincs név, nincs fiók. A brrbin nem tárol IP-címet.",
+      "signedIn": "A fejlesztők látják a(z) {{provider}} nevedet ({{name}}), és felvehetik veled a kapcsolatot.",
+      "link": "Adatvédelmi irányelvek"
+    },
+    "sender": {
+      "label": "Küldés mint",
+      "anonymous": "Névtelen",
+      "providers": {
+        "github": "GitHub",
+        "discord": "Discord"
+      },
+      "signInWith": "Bejelentkezés ezzel: {{provider}}",
+      "signOut": "Kijelentkezés",
+      "waiting": "Várakozás erre: {{provider}}",
+      "errors": {
+        "discordNotMember": "A Discord-fiókod nincs benne az autobrr Discord-szerverében. Csatlakozz a szerverhez és jelentkezz be újra, jelentkezz be GitHubbal, vagy küldd névtelenül.",
+        "refused": "A bejelentkezés elutasítva: {{reason}}",
+        "expired": "A bejelentkezés lejárt. Jelentkezz be újra.",
+        "popupBlocked": "A böngésződ letiltotta a bejelentkezési ablakot. Engedélyezd a felugró ablakokat a qui számára, majd jelentkezz be újra.",
+        "unavailable": "A brrbin most nem tud bejelentkeztetni. Próbáld újra később.",
+        "rateLimited": "Túl sok próbálkozás érkezett a hálózatodról. Várj egy percet, majd jelentkezz be újra.",
+        "startFailed": "Nem sikerült elindítani a bejelentkezést: {{message}}",
+        "signOutFailed": "Nem sikerült kijelentkezni: {{message}}"
+      }
+    },
+    "newerRelease": "A(z) {{running}} verziót futtatod. Megjelent a(z) <release>{{newer}}</release>.",
+    "send": "Küldés",
+    "sendAnyway": "Küldés mindenképp",
+    "sending": "Küldés folyamatban",
+    "sent": "Bejelentés elküldve",
+    "errors": {
+      "anonymousFull": {
+        "title": "A névtelen bejelentések mára beteltek",
+        "body": "Jelentkezz be a küldéshez, vagy próbáld újra holnap. A szöveged piszkozatként megmarad."
+      },
+      "signInRequired": "A bejelentés elküldéséhez jelentkezz be. A szöveged piszkozatként megmarad.",
+      "accountLimit": "Az elmúlt órában sok bejelentést küldtél. Próbáld újra később.",
+      "rateLimited": "Túl sok próbálkozás érkezett a hálózatodról. Várj egy percet, majd küldd újra. A szöveged piszkozatként megmarad.",
+      "reporterFull": "A bejelentéseid elfoglalták a brrbinben egy személynek járó összes helyet. Törölj egy régi bejelentést az Elküldött bejelentések között, majd küldd újra.",
+      "tooLarge": "A bejelentés túl nagy. Válassz kevesebb naplósort vagy kisebb képet.",
+      "tokenRejected": "A bejelentkezésed lejárt. Jelentkezz be újra, majd küldd el.",
+      "unavailable": "A brrbin most nem tud bejelentéseket fogadni. Próbáld újra később.",
+      "secretFound": "A qui nem küldte el a bejelentést, mert a kulcsok eltávolítása után is maradt benne titkos adat. Ez a qui hibája.",
+      "reportsOff": "A hibabejelentés ki van kapcsolva. Kapcsold be itt: <settings>Beállítások → Alkalmazás</settings>.",
+      "openFailed": "Nem sikerült megnyitni a hibabejelentéseket. Töltsd újra az oldalt, és próbáld újra.",
+      "sendFailed": "Nem sikerült elküldeni a bejelentést: {{message}}"
+    },
+    "sentReports": {
+      "title": "Elküldött bejelentések",
+      "subtitle": "A qui a lista minden megnyitásakor ellenőrzi a bejelentések állapotát.",
+      "subtitleOff": "A hibabejelentés ki van kapcsolva, ezért a qui az utoljára mentett állapotokat mutatja.",
+      "changed_one": "{{count}} állapot változott",
+      "changed_other": "{{count}} állapot változott",
+      "status": {
+        "received": "Beérkezett",
+        "issue": "#{{number}} számú issue lett belőle",
+        "issueClosed": "A(z) #{{number}} issue lezárva",
+        "closed": "Lezárva: {{reason}}",
+        "closedNoReason": "Lezárva",
+        "notSent": "Nincs elküldve"
+      },
+      "sentAnonymously": "Névtelenül elküldve",
+      "viewOnBrrbin": "Megtekintés a brrbinen",
+      "viewOnBrrbinHint": "A bejelentés megnyitásához jelentkezz be a brrbinre ({{provider}}) {{name}} néven.",
+      "delete": "Bejelentés törlése",
+      "deleteUnavailable": "A brrbin most nem tud bejelentéseket törölni. Próbáld újra később.",
+      "deleteFailed": "Nem sikerült törölni a bejelentést: {{message}}",
+      "empty": "Nincs elküldött bejelentés.",
+      "back": "Vissza a bejelentéshez"
+    },
+    "sendingWithImage": "A qui továbbítja a bejelentést…",
+    "sendingPercent": "Kép küldése… {{percent}}%"
+  },
+  "header": {
+    "currentInstance": "Jelenlegi példány: {{name}}. Kattints a váltáshoz.",
+    "connected": "Kapcsolódva",
+    "disconnected": "Lecsatlakozva",
+    "showFilters": "Szűrők megjelenítése",
+    "hideFilters": "Szűrők elrejtése",
+    "showFiltersWithCount_one": "Szűrők megjelenítése ({{count}} aktív)",
+    "showFiltersWithCount_other": "Szűrők megjelenítése ({{count}} aktív)",
+    "activeFiltersCount_one": "{{count}} aktív szűrő",
+    "activeFiltersCount_other": "{{count}} aktív szűrő",
+    "addTorrent": "Torrent hozzáadása",
+    "createTorrent": "Torrent létrehozása",
+    "torrentCreationTasks": "Torrentkészítési feladatok",
+    "instanceSettings": "Példány beállításai",
+    "addToInstance": "Hozzáadás a példányhoz",
+    "createForInstance": "Létrehozás a példányhoz",
+    "tasksForInstance": "A példány feladatai",
+    "settingsForInstance": "A példány beállításai",
+    "clearSearch": "Keresés törlése",
+    "searchTorrents": "Keresés név, kategória, címke szerint…",
+    "globPattern": "Glob minta...",
+    "smartSearchTitle": "Az okos keresés funkciói:",
+    "smartSearchGlob": "Glob minták:",
+    "smartSearchGlobExamples": "*.mkv, *1080p*, *S[0-9][0-9]E[0-9][0-9]*",
+    "smartSearchExclude": "Találatok elrejtése:",
+    "smartSearchExcludeExamples": "-x265, -*.mkv",
+    "smartSearchFuzzy": "Közelítő egyezés:",
+    "smartSearchFuzzyExample": "a \"breaking bad\" megtalálja ezt: \"Breaking.Bad\"",
+    "smartSearchDots": "Kezeli a pontokat, aláhúzásjeleket és zárójeleket",
+    "smartSearchFields": "A névben, kategóriában és címkékben keres",
+    "smartSearchEnter": "Az Enter azonnal keres",
+    "smartSearchAuto": "250 ms szünet után magától keres",
+    "smartSearchShortcut": "A keresőhöz nyomd meg: {{shortcutKey}}",
+    "smartSearchPalette": "A parancspaletta megnyitásához nyomd meg: {{shortcutKey}}",
+    "allScope": "MIND",
+    "unified": "Egyesített"
+  },
+  "titleBar": {
+    "speeds": "Le: {{download}} Fel: {{upload}}"
+  },
+  "unifiedScope": {
+    "unified": "Egyesített",
+    "collapseScope": "Egyesített nézet összecsukása",
+    "expandScope": "Egyesített nézet kibontása",
+    "allActive": "Minden aktív ({{count}})"
+  },
+  "commandPalette": {
+    "title": "Parancspaletta",
+    "placeholder": "Keresés oldalak, beállítások és torrentek között...",
+    "placeholderIn": "Keresés itt: {{name}}...",
+    "groups": {
+      "pages": "Oldalak",
+      "actions": "Műveletek"
+    },
+    "current": "Jelenlegi",
+    "statisticsNote": "A példányaid feltöltési és letöltési előzményei",
+    "searchTorrentsFor": "Torrentek keresése erre: \"{{query}}\"",
+    "torrentMatches_one": "{{count}} torrent egyezik",
+    "torrentMatches_other": "{{count}} torrent egyezik",
+    "noTorrentMatches": "Nincs egyező torrent",
+    "torrentCount_one": "{{count}} torrent",
+    "torrentCount_other": "{{count}} torrent",
+    "searching": "Keresés...",
+    "searchFailed": "A torrentkeresés nem sikerült",
+    "listFiltersApply": "A listaszűrők érvényesek",
+    "noMatchIn": "Itt nincs találat: {{name}}",
+    "moreOf": "További elemek ehhez: {{name}}",
+    "hints": {
+      "navigate": "Navigálás",
+      "open": "Megnyitás",
+      "more": "Több",
+      "searchTorrents": "Torrentek keresése",
+      "back": "Vissza"
+    }
+  },
+  "mobileNav": {
+    "dashboard": "Áttekintés",
+    "statistics": "Statisztika",
+    "clients": "Kliensek",
+    "settings": "Beállítások",
+    "qbittorrentClients": "qBittorrent kliensek",
+    "instances": "Példányok",
+    "loading": "Betöltés...",
+    "updateAvailable": "Frissítés érhető el",
+    "updateVersion": "Verzió: {{version}}",
+    "rssRunning": "A cross-seed RSS fut",
+    "rssEnabled": "A cross-seed RSS engedélyezve",
+    "scanRunning": "Vizsgálat fut",
+    "logout": "Kijelentkezés",
+    "version": "Verzió: {{version}}",
+    "viewOnGitHub": "Megnyitás a GitHubon",
+    "addInstance": "Példány hozzáadása",
+    "enableInstance": "Példány engedélyezése",
+    "more": "Több",
+    "find": "Keresés",
+    "groupPages": "Oldalak",
+    "groupApp": "Alkalmazás",
+    "disconnectedCount_one": "{{count}} példány lecsatlakozott",
+    "disconnectedCount_other": "{{count}} példány lecsatlakozott"
+  },
+  "footer": {
+    "copyright": "© {{years}} autobrr • GPL-2.0-or-later"
+  },
+  "actions": {
+    "cancel": "Mégse",
+    "close": "Bezárás",
+    "create": "Létrehozás",
+    "scrollToTop": "Görgetés a tetejére",
+    "search": "Keresés",
+    "select": "Kiválasztás",
+    "copyValue": "{{label}} másolása",
+    "clearSearch": "Keresés törlése",
+    "removeItem": "{{item}} eltávolítása"
+  },
+  "featureNotice": {
+    "gotIt": "Értem",
+    "problemReports": {
+      "title": "Hiba bejelentése a quiból",
+      "description": "Írd meg a fejlesztőknek, mi romlott el. A qui hozzáadja a szükséges részleteket, és semmit sem küld el, amíg te nem teszed."
+    }
+  },
+  "placeholders": {
+    "search": "Keresés...",
+    "selectItems": "Válassz elemeket..."
+  },
+  "feedback": {
+    "noResultsFound": "Nincs találat.",
+    "copied": "{{label}} a vágólapra másolva",
+    "copyFailed": "Nem sikerült a vágólapra másolni"
+  },
+  "errors": {
+    "unknown": "Ismeretlen hiba",
+    "httpStatus": "HTTP-hiba! Állapot: {{status}}",
+    "httpStatusHtml": "HTTP-hiba! Állapot: {{status}} (a szerver HTML hibaoldalt adott vissza)",
+    "ssoHtmlResponse": "Az API JSON helyett HTML választ küldött. Ha SSO proxy mögött vagy (Cloudflare Access, Pangolin stb.), frissítsd az oldalt, vagy nyisd meg újra a címet egy új lapon.",
+    "torrentFileDownloadFailed": "Nem sikerült letölteni a torrentfájlt: {{status}}",
+    "altSpeedToggle": "Nem sikerült módosítani az alternatív sebességkorlátokat: {{message}}",
+    "altSpeedToggleHidden": "Nem sikerült módosítani az alternatív sebességkorlátokat. Az inkognitó mód elrejti az okot."
+  },
+  "status": {
+    "disabled": "Letiltva",
+    "notContacted": "Nem volt kapcsolat",
+    "working": "Működik",
+    "updating": "Frissítés",
+    "error": "Hiba",
+    "unknown": "Ismeretlen",
+    "unavailable": "Nem elérhető",
+    "trackerError": "Trackerhiba",
+    "unreachable": "Elérhetetlen"
+  },
+  "contentTypeLabels": {
+    "movie": "Film",
+    "tv": "TV",
+    "music": "Zene",
+    "audiobook": "Hangoskönyv",
+    "book": "Könyv",
+    "comic": "Képregény",
+    "game": "Játék",
+    "app": "Alkalmazás",
+    "adult": "Felnőtt",
+    "unknown": "Ismeretlen"
+  },
+  "themeToggle": {
+    "changeTheme": "Téma váltása",
+    "appearance": "Megjelenés",
+    "mode": "Mód",
+    "light": "Világos",
+    "dark": "Sötét",
+    "system": "Rendszer",
+    "theme": "Téma",
+    "switchedToMode": "Átváltva {{mode}} módra",
+    "switchedToTheme": "Átváltva erre a témára: {{theme}}",
+    "switchedToThemeVariation": "Átváltva erre a témára: {{theme}} ({{variation}})",
+    "premiumThemeError": "Ehhez a témához licenc kell. Az aktiváláshoz nyisd meg a Beállítások → Témák menüt.",
+    "unlockThemes": "Témák feloldása"
+  },
+  "updateBanner": {
+    "updateAvailable": "Frissítés érhető el",
+    "versionAvailable": "Elérhető a(z) {{version}} verzió",
+    "dismiss": "Elvetés",
+    "whatsNew": "Újdonságok",
+    "updatedTo": "Frissítve erre: {{version}}"
+  },
+  "whatsNew": {
+    "title": "Újdonságok a(z) {{version}} verzióban",
+    "released": "Megjelent: {{when}}",
+    "releasedWithCurrent": "Megjelent: {{when}} · A te verziód: v{{version}}",
+    "empty": "Ehhez a kiadáshoz nincsenek megjegyzések.",
+    "allChanges": "Minden változás",
+    "groups": {
+      "breaking": "Visszafelé nem kompatibilis változások",
+      "features": "Új funkciók",
+      "fixes": "Hibajavítások",
+      "improvements": "Fejlesztések"
+    },
+    "general": "Általános",
+    "areas": {
+      "api": "API",
+      "authentication": "Hitelesítés",
+      "automations": "Automatizálások",
+      "backups": "Biztonsági mentések",
+      "clientMigration": "Kliens átállítása",
+      "clientProxy": "Kliens proxy",
+      "configuration": "Konfiguráció",
+      "crossSeed": "Cross-seed",
+      "dashboard": "Áttekintés",
+      "database": "Adatbázis",
+      "dirScan": "Mappavizsgálat",
+      "docker": "Docker",
+      "filesAndPaths": "Fájlok és útvonalak",
+      "indexers": "Indexelők",
+      "instances": "Példányok",
+      "integrations": "Integrációk",
+      "license": "Licenc",
+      "liveUpdates": "Élő frissítések",
+      "logs": "Naplók",
+      "metrics": "Metrikák",
+      "orphanScan": "Árva fájlok vizsgálata",
+      "peers": "Partnerek",
+      "preferences": "Beállítások",
+      "problemReports": "Hibabejelentések",
+      "qbittorrent": "qBittorrent",
+      "rss": "RSS",
+      "search": "Keresés",
+      "selfUpdate": "Önfrissítés",
+      "shares": "Megosztások",
+      "ssh": "SSH",
+      "statistics": "Statisztika",
+      "support": "Támogatás",
+      "systemNotices": "Rendszerértesítések",
+      "themes": "Témák",
+      "torrents": "Torrentek",
+      "trackerIcons": "Tracker ikonok",
+      "transfers": "Átvitelek",
+      "webUi": "Webes felület",
+      "windows": "Windows"
+    },
+    "contributors": "Közreműködők:",
+    "fullNotes": "Teljes kiadási megjegyzések"
+  },
+  "systemNotice": {
+    "needsAttention": "Figyelmet igényel",
+    "since": "{{time}} óta, {{age}}",
+    "causeLabel": "Ok",
+    "actionFallback": "Ugrás a javításhoz",
+    "kinds": {
+      "recording_stopped": {
+        "short": "A rögzítés leállt",
+        "title": "A rögzítés leállt",
+        "effect": "A qui nem tudja írni az átviteli előzményeket. A következő írásnál újra próbálkozik.",
+        "fix": "Győződj meg róla, hogy van szabad hely a lemezen, és a qui tudja írni az adatbázisfájlját.",
+        "menuFix": "Szabadíts fel helyet az adatbázisnak"
+      },
+      "shrink_failed": {
+        "short": "A tömörítés nem sikerült",
+        "title": "A tömörítés nem sikerült",
+        "effect": "A qui nem tudta kisebbre tömöríteni az adatbázisfájlt. Az adatbázis nem változott, a qui rendesen működik.",
+        "fix": "A részletek a qui naplójában vannak.",
+        "menuFix": "Olvasd el a qui naplóját",
+        "reasons": {
+          "disk_full": {
+            "fix": "Túl kevés a szabad hely a lemezen. A tömörítéshez az adatbázisfájl méretének akár kétszerese is kellhet. Szabadíts fel helyet, majd próbáld újra.",
+            "menuFix": "Szabadíts fel helyet, majd próbáld újra"
+          },
+          "locked": {
+            "fix": "Egy másik program foglalta az adatbázisfájlt. Állítsd le azt a programot (például mentőeszközt vagy adatbázis-nézegetőt), majd próbáld újra.",
+            "menuFix": "Állítsd le a másik programot, majd próbáld újra"
+          }
+        }
+      },
+      "pre_migration_copy_failed": {
+        "short": "Az adatbázis másolása nem sikerült",
+        "title": "Az adatbázis másolása nem sikerült",
+        "effect": "A qui ennél a frissítésnél nem tudta elmenteni az adatbázis másolatát, így nincs visszaút az előző verzióra.",
+        "fix": "A qui rendesen működik. Győződj meg róla, hogy az adatmappában van szabad hely, és a qui tud bele írni, hogy a következő frissítés előtt menthessen másolatot.",
+        "menuFix": "Szabadíts fel helyet a következő frissítés előtt"
+      },
+      "low_disk": {
+        "short": "Kevés a lemezhely",
+        "title": "Kevés a lemezhely",
+        "effect": "A qui adatbázisának lemezén kevés a szabad hely. Ha a lemez megtelik, a qui minden írása meghiúsul.",
+        "fix": "Szabadíts fel helyet, csökkentsd a \"Napi részletek megtartása\" értékét, vagy töröld a régebbi előzményeket a Statisztika beállításaiban.",
+        "menuFix": "Szabadíts fel helyet az adatbázisnak",
+        "action": "Statisztika beállításainak megnyitása"
+      },
+      "redacted_key_rejected": {
+        "short": "A Redacted-kulcs elutasítva",
+        "title": "A Redacted elutasította az API-kulcsot",
+        "effect": "A Redacted elutasította a legutóbbi keresést. A qui a következő keresésnél újra lekérdezi.",
+        "fix": "Ha a kulcs hibás, hozz létre Torrents jogosultságú API-kulcsot a Redacted profilbeállításaidban, és illeszd be a qui Gazelle (OPS/RED) beállításaiba. Ha a Redacted a qui IP-címét tiltotta ki, az új kulcs nem segít: keresd meg a Redacted stábját.",
+        "menuFix": "Illessz be új kulcsot a beállításokban",
+        "action": "Gazelle (OPS/RED) beállítások megnyitása"
+      },
+      "orpheus_key_rejected": {
+        "short": "Az Orpheus-kulcs elutasítva",
+        "title": "Az Orpheus elutasította az API-kulcsot",
+        "effect": "Az Orpheus elutasította a legutóbbi keresést. A qui a következő keresésnél újra lekérdezi.",
+        "fix": "Ha a kulcs hibás, hozz létre Torrents jogosultságú API-kulcsot az Orpheus profilbeállításaidban, és illeszd be a qui Gazelle (OPS/RED) beállításaiba. Ha az Orpheus a qui IP-címét tiltotta ki, az új kulcs nem segít: keresd meg az Orpheus stábját.",
+        "menuFix": "Illessz be új kulcsot a beállításokban",
+        "action": "Gazelle (OPS/RED) beállítások megnyitása"
+      },
+      "library_scan_schedule_blocked": {
+        "short": "Az ütemezett könyvtárvizsgálat elakadt",
+        "title": "Az ütemezett könyvtárvizsgálat nem tud lefutni",
+        "effect": "A qui nem tudja elindítani az ütemezett könyvtárvizsgálatot. Óránként újra próbálkozik.",
+        "fix": "Ellenőrizd a könyvtárvizsgálat beállításait. A qui óránként újra próbálkozik.",
+        "menuFix": "Ellenőrizd a könyvtárvizsgálat beállításait",
+        "action": "Könyvtárvizsgálat beállításainak megnyitása",
+        "reasons": {
+          "torznab_pick_no_indexer": {
+            "fix": "A könyvtárvizsgálat beállításaiban csak Torznab indexelők vannak kiválasztva, és egy Torznab indexelő sincs engedélyezve. Engedélyezz egy Torznab indexelőt, vagy válassz más oldalakat a könyvtárvizsgálat beállításaiban. A qui óránként újra próbálkozik.",
+            "menuFix": "Engedélyezz egy Torznab indexelőt"
+          },
+          "gazelle_pick_no_key": {
+            "fix": "A könyvtárvizsgálat beállításaiban csak RED vagy OPS van kiválasztva, és egyik kiválasztott oldalhoz sincs API-kulcs. Add meg a kulcsot a Gazelle (OPS/RED) beállításokban, vagy válassz más oldalakat a könyvtárvizsgálat beállításaiban. A qui óránként újra próbálkozik.",
+            "menuFix": "Add meg a RED- vagy OPS-kulcsot"
+          },
+          "no_indexer": {
+            "fix": "Egy indexelő sincs engedélyezve. Engedélyezz egy Torznab indexelőt, vagy adj meg RED- vagy OPS-kulcsot a Gazelle (OPS/RED) beállításokban. A qui óránként újra próbálkozik.",
+            "menuFix": "Engedélyezz egy indexelőt"
+          },
+          "instance_missing": {
+            "fix": "A mentett könyvtárvizsgálat-beállításokban nincs forráspéldány kiválasztva, vagy a kiválasztottak már nem léteznek. Válassz legalább egy példányt a könyvtárvizsgálat beállításaiban, majd mentsd el. A qui óránként újra próbálkozik.",
+            "menuFix": "Válassz egy példányt, majd mentsd el"
+          },
+          "instances_disabled": {
+            "fix": "A mentett könyvtárvizsgálat-beállításokban szereplő összes példány le van tiltva a quiban. Engedélyezz legalább egyet, vagy válassz egy engedélyezett példányt a könyvtárvizsgálat beállításaiban, és mentsd el. A qui óránként újra próbálkozik.",
+            "menuFix": "Engedélyezz egy példányt, vagy válassz másikat"
+          },
+          "instances_unavailable": {
+            "fix": "A mentett könyvtárvizsgálat-beállításokban szereplő egyik példányban sem lehet keresni. Ellenőrizd, hogy a qBittorrent és az esetleges cross-seed példány online-e, vagy válassz másik példányt a könyvtárvizsgálat beállításaiban, és mentsd el. A qui óránként újra próbálkozik.",
+            "menuFix": "Ellenőrizd, hogy a qBittorrent online-e"
+          }
+        }
+      }
+    },
+    "actions": {
+      "tryAgain": "Próbáld újra",
+      "dismiss": "Elvetés",
+      "openLog": "Napló megnyitása"
+    },
+    "unknown": {
+      "short": "Rendszerértesítés",
+      "title": "Rendszerértesítés",
+      "effect": "A qui olyan hibát talált, amely a beavatkozásodat igényli.",
+      "fix": "A részletek a qui naplójában vannak.",
+      "menuFix": "Olvasd el a qui naplóját"
+    },
+    "dismissFailed": "Nem sikerült elvetni az értesítést"
+  },
+  "passwordBanner": {
+    "title": "Jelszóhiba észlelve",
+    "description": "Néhány példány nem tudja visszafejteni a mentett jelszavát, valószínűleg egy konfigurációváltozás miatt. Add meg újra minden érintett példány jelszavát.",
+    "openSettings": "Jelszavak újbóli megadása"
+  },
+  "databaseShrink": {
+    "done": "Az adatbázisfájl {{before}} méretről {{after}} méretre tömörült",
+    "nextStart": "A tömörítés a qui következő indításakor fut le",
+    "failed": "Nem sikerült tömörítést kérni",
+    "overlayTitle": "Adatbázis tömörítése…",
+    "overlayDetail": "Nagy adatbázisnál ez néhány percig is eltarthat. Az oldal újratöltődik, amint a qui újra válaszol."
+  },
+  "pageVersion": {
+    "updated": "A qui most {{version}} verziójú",
+    "pageShows": "Ez az oldal még a(z) {{pageVersion}} verziót mutatja",
+    "buildChanged": "A qui buildje megváltozott",
+    "pageShowsPrevious": "Ez az oldal még az előző felületet mutatja",
+    "reload": "Újratöltés",
+    "reloading": "Újratöltés..."
+  },
+  "notFound": {
+    "title": "Hoppá! Eltévedtél a swarmban?",
+    "subtitle": "Úgy tűnik, ismeretlen vizekre keveredtél.",
+    "bugReport": "Ha szerinted ez hiba, és nem csak egy hiányzó hivatkozás,",
+    "reportTo": "nyugodtan jelezd a",
+    "githubRepository": "GitHub-tárolónkban",
+    "getBackOnTrack": "Egyébként segítünk visszatalálni!",
+    "returnToDashboard": "Vissza az áttekintéshez",
+    "path": "Nincs oldal itt:",
+    "openPalette": "Oldalak keresése…"
+  },
+  "magnetHandler": {
+    "registerPrompt": "A qui regisztrálása magnet linkek kezelőjeként",
+    "register": "Regisztrálás",
+    "dismiss": "Elvetés",
+    "registrationRequested": "Magnet-kezelő regisztrálása kérve",
+    "registrationFailed": "Nem sikerült regisztrálni a magnet-kezelőt",
+    "guidance": {
+      "standalone": "A regisztráláshoz nyisd meg a quit egy normál böngészőlapon (a kérdés a címsorban jelenhet meg, amit a PWA-k nem mutatnak).",
+      "chromium": "A Chrome ezt gyakran egy kis protokollkezelő ikonként mutatja a címsorban; ha semmi nem jelenik meg, engedélyezd a protokollkezelőket itt: chrome://settings/handlers.",
+      "default": "Ha a böngésző rákérdez, fogadd el a regisztráció befejezéséhez."
+    }
+  },
+  "fieldHelp": {
+    "trigger": "További információ"
+  },
+  "numberInput": {
+    "unlimited": "Korlátlan"
+  },
+  "dateTime": {
+    "na": "N/A",
+    "justNow": "Épp most",
+    "today": "Ma",
+    "yesterday": "Tegnap",
+    "past": "{{value}} ezelőtt",
+    "future": "{{value}} múlva",
+    "units": {
+      "second_one": "{{count}} másodperc",
+      "second_other": "{{count}} másodperc",
+      "minute_one": "{{count}} perc",
+      "minute_other": "{{count}} perc",
+      "hour_one": "{{count}} óra",
+      "hour_other": "{{count}} óra",
+      "day_one": "{{count}} nap",
+      "day_other": "{{count}} nap",
+      "week_one": "{{count}} hét",
+      "week_other": "{{count}} hét",
+      "month_one": "{{count}} hónap",
+      "month_other": "{{count}} hónap",
+      "year_one": "{{count}} év",
+      "year_other": "{{count}} év"
+    }
+  },
+  "dataUnits": {
+    "byte": {
+      "B": "B",
+      "KiB": "KiB",
+      "MiB": "MiB",
+      "GiB": "GiB",
+      "TiB": "TiB",
+      "PiB": "PiB"
+    },
+    "bit": {
+      "b": "b",
+      "Kb": "Kb",
+      "Mb": "Mb",
+      "Gb": "Gb",
+      "Tb": "Tb"
+    },
+    "perSecond": "{{unit}}/s",
+    "valueWithUnit": "{{value}} {{unit}}"
+  },
+  "support": {
+    "title": "A qui támogatása",
+    "heading": "Segíts karbantartani a quit",
+    "intro": "A qui ingyenes, és ugyanúgy működik, akár fizetsz, akár nem. A támogatás a ráfordított időt és az eszközöket fedezi.",
+    "licensed": "Köszönjük, hogy megvetted a témalicencet.",
+    "releases_one": "A quinak {{count}} kiadása volt az elmúlt 12 hónapban.",
+    "releases_other": "A quinak {{count}} kiadása volt az elmúlt 12 hónapban.",
+    "releaseMap": "Az elmúlt 52 hét, minden nap egy négyzet. A világos négyzet kiadási napot jelöl.",
+    "releaseDay": "Kiadási nap",
+    "plans": {
+      "yearly": "{{price}} évente",
+      "yearlyNote": "{{price}} havonta, évente fizetve",
+      "yearlyNoteWithLicense": "{{price}} havonta, évente fizetve. A témalicencet is tartalmazza.",
+      "once": "{{price}} egyszeri díj",
+      "lifetimeNote": "Örökös támogató",
+      "lifetimeNoteWithLicense": "Örökös támogató. A témalicencet is tartalmazza.",
+      "license": "Témalicenc, {{price}} ártól",
+      "licenseNote": "Minden jelenlegi és jövőbeli prémium téma, örökre"
+    },
+    "checkout": "Tovább a fizetéshez",
+    "fromPrice": "{{price}} ártól",
+    "terms": {
+      "yearly": "Ma {{price}} összeget fizetsz, majd évente {{price}} összeget, amíg le nem mondod.",
+      "once": "Ma egyszer {{price}} összeget fizetsz. Nem újul meg. Ha többet adnál, <amount>válaszd meg az összeget</amount>.",
+      "license": "Egyszeri, legalább {{price}} összegű fizetés, amelyet a pénztárnál állítasz be. Nincs előfizetés."
+    },
+    "perks": {
+      "yearly": "A támogatók Támogató jelvényt kapnak a quiban és támogatói rangot a Discordon. Fizetés után add hozzá a támogatói kulcsodat ehhez a szerverhez.",
+      "license": "A licenc feloldja a prémium témákat. Fizetés után add hozzá a licenckulcsodat ehhez a szerverhez."
+    },
+    "existing": "Már támogató vagy?",
+    "addKey": "Add hozzá a támogatói kulcsodat",
+    "key": {
+      "help": "A támogatói kulcsodat a fizetési oldalon és a nyugtát tartalmazó e-mailben találod.",
+      "label": "Támogatói kulcs",
+      "submit": "Kulcs hozzáadása",
+      "back": "Vissza",
+      "activating": "Aktiválás…"
+    },
+    "ended": "A szerveren lévő támogatói kulcs már nem érvényes. A qui naponta újra ellenőrzi. Ha a támogatásod lejárt, a témalicenced megmarad. A kulcsát a <portal>licencportálon</portal> találod, add hozzá a Beállítások Témák részében.",
+    "removeKey": "Támogatói kulcs eltávolítása a szerverről",
+    "supporter": {
+      "badge": "Támogató",
+      "title": "Támogatod a quit",
+      "thanks": "Köszönjük. A támogatásod a quiba fektetett időt és az eszközöket fedezi.",
+      "detail": "Megkaptad a Támogató jelvényt a quiban és a támogatói rangot a Discordon. A támogatásod a prémium témákat is feloldja, és örökös témalicenc is jár hozzá. A licenckulcsot a <portal>licencportálon</portal> találod.",
+      "manage": "Támogatás kezelése vagy lemondása"
+    },
+    "reminder": {
+      "title_one": "A qui {{count}} napja fut ezen a szerveren",
+      "title_other": "A qui {{count}} napja fut ezen a szerveren",
+      "tooltip": "Ezen a szerveren számoljuk, és soha nem küldjük el. A qui évente egyszer kérdez rá.",
+      "subtitle": "Támogasd a quit. A qui évente egyszer kérdez rá.",
+      "notNow": "Most nem",
+      "serverDays_one": "Ez a szerver {{count}} napja futtatja a quit. A qui ezt ezen a szerveren számolja, és soha nem küldi el.",
+      "serverDays_other": "Ez a szerver {{count}} napja futtatja a quit. A qui ezt ezen a szerveren számolja, és soha nem küldi el.",
+      "notNowToast": "A qui egy év múlva kérdez újra",
+      "dontAskAgain": "Ne kérdezd többet",
+      "offToast": "A qui nem fog többet kérdezni",
+      "offToastDescription": "A támogatás gombja megmarad. Az emlékeztetőt a Beállítások Alkalmazás részében kapcsolhatod vissza.",
+      "undo": "Visszavonás",
+      "hiddenToast": "A támogatás gombja el van rejtve",
+      "hiddenToastDescription": "A qui nem fog többet kérdezni. A gombot a Beállítások Alkalmazás részében hozhatod vissza.",
+      "notForYou": "Nem neked való? <reminder>Kapcsold ki az éves emlékeztetőt</reminder>, vagy <heart>rejtsd el a szívet</heart>. A Beállításokban mindkettő visszahozható.",
+      "notForYouHeart": "Nem neked való? <heart>Rejtsd el a szívet</heart>. A Beállításokban visszahozhatod."
+    },
+    "removeKeyConfirm": {
+      "title": "Eltávolítod a támogatói kulcsot?",
+      "description": "A szerver elveszíti a támogatói hozzáférést, amíg újra hozzá nem adod a kulcsot.",
+      "confirm": "Támogatói kulcs eltávolítása"
+    }
+  },
+  "labels": {
+    "path": "Útvonal",
+    "beta": "Béta"
+  },
+  "kit": {
+    "loadFailed": "Ez a rész nem töltődött be.",
+    "retry": "Próbáld újra",
+    "edit": "Szerkesztés",
+    "moreActions": "További műveletek",
+    "enabled": "Engedélyezve",
+    "clearSelection": "Kijelölés törlése",
+    "undo": "Visszavonás",
+    "unsaved": "Nem mentett módosítások",
+    "refreshFailed": "Nem sikerült frissíteni. Lehet, hogy a látható értékek elavultak."
+  },
+  "listFilter": {
+    "all": "Összes"
+  },
+  "indexerWait": {
+    "unavailableInProwlarr": "A Prowlarrban nem elérhető eddig: {{time}}",
+    "prowlarrQueryLimit": "Elérted a Prowlarr lekérdezési korlátját"
+  },
+  "codeBlock": {
+    "json": "JSON",
+    "shell": "Shell",
+    "toml": "TOML"
+  },
+  "konami": {
+    "title": "Nyúlfutás",
+    "hint": "Ugráshoz nyomj Szóközt vagy koppints.",
+    "sound": "Hanghatások",
+    "shield": "Gyűjts össze három répát egy pajzsért.",
+    "score": "Pontszám: {{score}}",
+    "best": "Legjobb: {{score}}",
+    "gameOver": "Vége a játéknak"
+  },
+  "clientSettings": {
+    "syncFailed": "A beállításaid nem jutottak el a szerverre. A többi böngésző még a régieket mutatja.",
+    "tryAgain": "Próbáld újra"
+  },
+  "auth": {
+    "unreachableTitle": "A qui nem érhető el",
+    "unreachableDescription": "A qui nem válaszolt. Lehet, hogy frissítés után újraindul, vagy nincs hálózat.",
+    "retry": "Próbáld újra",
+    "retrying": "Újrapróbálkozás…"
+  },
+  "routeError": {
+    "title": "Hiba történt az oldalon",
+    "description": "Töltsd újra az oldalt. Ha a hiba visszatér, jelentsd be, hogy a fejlesztők kijavíthassák.",
+    "reload": "Oldal újratöltése",
+    "report": "Hiba bejelentése…"
+  },
+  "incognito": {
+    "turnOn": "Inkognitó mód bekapcsolása",
+    "turnOff": "Inkognitó mód kikapcsolása",
+    "off": "Ki",
+    "on": "Be"
+  },
+  "statistics": {
+    "partial": "Részleges időszak",
+    "partialHelp": "Az előzmények {{date}} óta teljesek, így ebből az időszakból az az előtti adatok hiányoznak.",
+    "chart": {
+      "gapLabel": "szünet: {{duration}}",
+      "otherCount": "Egyéb ({{groups}})"
+    },
+    "groups": {
+      "public": "Nyilvános",
+      "noTracker": "Nincs tracker"
+    }
+  },
+  "toasts": {
+    "region": "Üzenetek",
+    "details": "Részletek",
+    "stillWorking": "Még dolgozik",
+    "more_one": "Még {{count}} üzenet",
+    "more_other": "Még {{count}} üzenet",
+    "failed_one": "{{count}} sikertelen",
+    "failed_other": "{{count}} sikertelen",
+    "recent": {
+      "title": "Legutóbbi üzenetek",
+      "clear": "Törlés",
+      "empty": "Még nincs üzenet. Itt jelennek meg a munkamenet eredményei.",
+      "now": "most"
+    }
+  },
+  "shortcuts": {
+    "commands": {
+      "openDashboard": "Áttekintés megnyitása",
+      "openStatistics": "Statisztika megnyitása",
+      "openSearch": "Keresés megnyitása",
+      "openCrossSeed": "Cross-seed megnyitása",
+      "openAutomations": "Automatizálások megnyitása",
+      "openTransfers": "Átvitelek megnyitása",
+      "openBackups": "Biztonsági mentések megnyitása",
+      "openRss": "RSS megnyitása",
+      "openSettings": "Beállítások megnyitása",
+      "openLogs": "Naplók megnyitása",
+      "openInstance1": "1. példány megnyitása",
+      "openInstance2": "2. példány megnyitása",
+      "openInstance3": "3. példány megnyitása",
+      "openInstance4": "4. példány megnyitása",
+      "openInstance5": "5. példány megnyitása",
+      "openInstance6": "6. példány megnyitása",
+      "openInstance7": "7. példány megnyitása",
+      "openInstance8": "8. példány megnyitása",
+      "openInstance9": "9. példány megnyitása",
+      "openUnified": "Egyesített nézet megnyitása",
+      "resume": "Folytatás",
+      "pause": "Szüneteltetés",
+      "forceStartOn": "Kényszerített indítás",
+      "forceStartOff": "Kényszerített indítás kikapcsolása",
+      "recheck": "Kényszerített újraellenőrzés",
+      "reannounce": "Újrajelentkezés a trackernél",
+      "cancelScheduledDelete": "Ütemezett törlés visszavonása",
+      "delete": "Törlés",
+      "topPriority": "Legmagasabb prioritás",
+      "increasePriority": "Prioritás növelése",
+      "decreasePriority": "Prioritás csökkentése",
+      "bottomPriority": "Legalacsonyabb prioritás",
+      "setTags": "Címkék beállítása",
+      "setCategory": "Kategória beállítása",
+      "setLocation": "Hely beállítása",
+      "rename": "Torrent átnevezése",
+      "setComment": "Megjegyzés beállítása",
+      "setShareLimits": "Megosztási korlátok beállítása",
+      "setSpeedLimits": "Sebességkorlátok beállítása",
+      "sequentialDownloadOn": "Soros letöltés bekapcsolása",
+      "sequentialDownloadOff": "Soros letöltés kikapcsolása",
+      "autoTmmOn": "TMM bekapcsolása",
+      "autoTmmOff": "TMM kikapcsolása",
+      "export": "Torrent exportálása",
+      "transfer": "Átvitel másik példányra",
+      "share": "Megosztás valakivel"
+    },
+    "keys": {
+      "ctrl": "Ctrl",
+      "alt": "Alt",
+      "shift": "Shift",
+      "meta": "Meta",
+      "enter": "Enter",
+      "backspace": "Backspace",
+      "escape": "Escape",
+      "delete": "Törlés",
+      "insert": "Insert",
+      "space": "Szóköz",
+      "tab": "Tab",
+      "arrowUp": "Fel nyíl",
+      "arrowDown": "Le nyíl",
+      "arrowLeft": "Bal nyíl",
+      "arrowRight": "Jobb nyíl",
+      "home": "Home",
+      "end": "End",
+      "pageUp": "Page Up",
+      "pageDown": "Page Down",
+      "clear": "Törlés",
+      "contextMenu": "Menü",
+      "help": "Súgó",
+      "pause": "Szüneteltetés",
+      "printScreen": "Print Screen"
+    }
+  }
+}

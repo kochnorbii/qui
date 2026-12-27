@@ -1,0 +1,193 @@
+{
+  "title": "Statisztika",
+  "recordingSince": "Rögzítés kezdete: {{date}}",
+  "notRecording": "A qui még semmilyen forgalmat nem rögzített.",
+  "periods": {
+    "24h": "24 óra",
+    "7d": "7 nap",
+    "30d": "30 nap",
+    "1y": "Év",
+    "all": "Teljes idő",
+    "custom": "Egyéni"
+  },
+  "customRange": {
+    "from": "Első nap",
+    "to": "Utolsó nap",
+    "pick": "Válassz napot",
+    "apply": "Alkalmaz",
+    "range": "{{from}} – {{to}}"
+  },
+  "instances": {
+    "all": "Minden példány",
+    "count_one": "{{count}} példány",
+    "count_other": "{{count}} példány",
+    "removed": "eltávolítva"
+  },
+  "seriesColors": {
+    "label": "Adatsorok színei",
+    "distinct": "Eltérő színek",
+    "theme": "Téma színei"
+  },
+  "tiles": {
+    "uploaded": "Feltöltve",
+    "downloaded": "Letöltve",
+    "ratio": "Arány",
+    "buffer": "Puffer: {{buffer}}",
+    "crossSeed": "Cross-seedből",
+    "crossSeedShare": "A feltöltés {{percent}}%-a",
+    "change": "{{change}} az előző időszakhoz képest",
+    "unique": "Egyedi méret",
+    "uniqueTotal": "{{size}}, ha minden másolat teljesen számít",
+    "uniqueNone": "Ebben az időszakban nem készült másolatcsoport"
+  },
+  "chart": {
+    "title": "Forgalom az idő függvényében",
+    "descriptionHour": "Tracker szerint, óránként",
+    "descriptionDay": "Tracker szerint, naponta",
+    "upload": "Feltöltés",
+    "download": "Letöltés",
+    "other": "Egyéb",
+    "total": "Összesen",
+    "gap": "{{duration}} rögzítési szünetet tartalmaz",
+    "foldedDay": "(egész nap, UTC)",
+    "weekOf": "{{date}} hete",
+    "empty": "Ebben az időszakban nem volt forgalom."
+  },
+  "yearView": {
+    "title": "Feltöltés az időszakban",
+    "description": "Csak feltöltés, az utolsó 53 hétre naponta, előtte havonta, tracker szerint",
+    "calendar": "Napi feltöltés, utolsó 53 hét",
+    "less": "Kevesebb",
+    "more": "Több",
+    "day": "{{date}}: {{uploaded}} feltöltve",
+    "dayNotRecorded": "{{date}}: nem rögzített",
+    "dayGap": "{{day}}. {{gap}}",
+    "bestDay": "Legjobb nap",
+    "bestMonth": "Legjobb hónap",
+    "weekends": "Hétvégék",
+    "weekendsDetail": "a feltöltésből szombaton vagy vasárnap történt",
+    "months": "Havi feltöltés tracker szerint"
+  },
+  "errors": {
+    "load": "Nem sikerült betölteni a statisztikát: {{message}}"
+  },
+  "events": {
+    "title": "Hozzáadott és törölt",
+    "description": "Az egyes UTC napokon hozzáadott, befejezett és törölt torrentek.",
+    "added": "Hozzáadva",
+    "completed": "Befejezett",
+    "deleted": "Törölve",
+    "empty": "Ebben az időszakban nem volt hozzáadás, befejezés vagy törlés."
+  },
+  "deletes": {
+    "title": "Törölt torrentek",
+    "description": "Ki törölte az egyes torrenteket, és milyen értékekkel zártak. A legutóbbi törlés van elöl.",
+    "filters": {
+      "label": "Törölte",
+      "automation": "Automatizálások",
+      "user": "Te",
+      "other": "Egyéb"
+    },
+    "causes": {
+      "automation": "Automatizálás",
+      "user": "Te",
+      "backupRestore": "Mentés visszaállítása",
+      "clientProxy": "Client Proxy kulcs",
+      "outside": "A quin kívül"
+    },
+    "columns": {
+      "time": "Törölve",
+      "cause": "Törölte",
+      "uploaded": "Végső feltöltés",
+      "ratio": "Végső arány",
+      "seeded": "Seedelési idő"
+    },
+    "empty": "Ebben az időszakban nem töröltek torrentet.",
+    "shown": "{{shown}} / {{total}}",
+    "more": "Több megjelenítése",
+    "final": "Arány: {{ratio}} · Seedelési idő: {{seeded}}"
+  },
+  "allTimeNote": "A teljes időszak tartalmazza a kiinduló értéket: azokat a bájtokat, amelyek a torrenteknek az első rögzítéskor megvoltak. A diagram nem mutatja, mert nincs dátuma.",
+  "table": {
+    "title": "Csoportok szerint",
+    "descriptionTracker": "Az időszak forgalma trackerenként. Válassz egy sort a részletekhez.",
+    "descriptionCategory": "Az időszak forgalma kategóriánként, abban a kategóriában, amelyben a torrent a bájtok mozgásakor volt. Válassz egy sort a részletekhez.",
+    "descriptionRelease": "Az időszak forgalma a qui által a torrentnevekből kiolvasott értékek szerint. Válassz egy sort a részletekhez.",
+    "groupBy": "Csoportosítás",
+    "groupings": {
+      "tracker": "Tracker",
+      "category": "Kategória",
+      "releaseGroup": "Release csoport",
+      "resolution": "Felbontás",
+      "source": "Forrás",
+      "contentType": "Tartalomtípus"
+    },
+    "columns": {
+      "tracker": "Tracker",
+      "uploaded": "Feltöltve",
+      "downloaded": "Letöltve",
+      "ratio": "Arány",
+      "buffer": "Puffer",
+      "torrents": "Torrentek",
+      "size": "Méret",
+      "seeded": "Seedelt"
+    },
+    "seededValue": "{{value}}x",
+    "total": "Összesen",
+    "shown": "{{shown}} / {{total}}",
+    "range": "{{from}}–{{to}} / {{total}}",
+    "previousPage": "Előző oldal",
+    "nextPage": "Következő oldal",
+    "showMore": "Több megjelenítése",
+    "showAll": "Összes megjelenítése",
+    "showFewer": "Kevesebb megjelenítése",
+    "noCategory": "Nincs kategória",
+    "none": "Nincs",
+    "liveError": "Nem sikerült betölteni a jelenleg a qBittorrentben lévő torrenteket: {{message}}",
+    "liveNote": "A Torrentek, Méret és Seedelt a jelenleg a qBittorrentben lévő torrentekre vonatkozik, nem az időszakra. A Seedelt az élettartam alatti feltöltésük osztva a méretükkel.",
+    "categoryNote": "A qui a kategóriaösszegeket UTC naponként tárolja. Az UTC nap közben kezdődő vagy végződő időszak az egész napot számolja, ezért a kategóriák összege eltérhet a fent látható számoktól.",
+    "releaseNote": "A qui ezeket az értékeket a torrentnevekből olvassa ki, és minden torrent bájtjait UTC naponként tárolja. Az UTC nap közben kezdődő vagy végződő időszak az egész napot számolja, ezért a sorok összege eltérhet a fent látható számoktól.",
+    "baselineNote": "A teljes időszakban minden sor tartalmazza a torrentjei kiinduló értékét."
+  },
+  "detail": {
+    "share": "Részesedés a feltöltésből",
+    "shareOf": "ebből: {{total}}",
+    "crossSeed": "Cross-seedből",
+    "crossSeedShare": "a feltöltés {{percent}}-a",
+    "bestHour": "Legjobb óra",
+    "bestDay": "Legjobb nap",
+    "averageHour": "Óránkénti átlag",
+    "averageDay": "Napi átlag",
+    "chartHour": "{{group}} óránként",
+    "chartDay": "{{group}} naponta",
+    "chartWeek": "{{group}} hetente",
+    "chartLegend": "Feltöltés a vonal felett, letöltés alatta",
+    "topTorrents": "{{group}} legnagyobb torrentjei",
+    "topTorrentsCategoryNote": "Egy kategória legnagyobb torrentjei a torrentek jelenlegi kategóriáját követik."
+  },
+  "topTorrents": {
+    "title": "Legnagyobb torrentek",
+    "description": "Az időszakban legtöbbet feltöltő torrentek. Válassz egy sort a napi feltöltéséhez.",
+    "columns": {
+      "torrent": "Torrent",
+      "first24h": "Első 24 óra"
+    },
+    "deleted": "Törölve",
+    "crossSeed": "Cross-seed",
+    "note": "A törölt torrent névvel együtt megtartja a helyét. A torrent a jelenlegi trackeréhez számít. Az Első 24 óra a hozzáadás utáni 24 óra feltöltése. Üres, ha a qui csak azután látta először a torrentet.",
+    "seededNote": "A Seedelt az időszak feltöltése osztva a torrent méretével. Az 1,00x egy teljes másolat.",
+    "utcNote": "Minden oszlop egy UTC nap.",
+    "yearNote": "Minden oszlop egy UTC nap, az éves oszlopot kivéve: a részletek megőrzési ideje után a qui torrentenként és évenként egy számot tart meg."
+  },
+  "growth": {
+    "title": "Könyvtár növekedése",
+    "description": "Torrentek: {{torrents}}. Teljes méret és Egyedi méret UTC naponként.",
+    "descriptionEmpty": "Teljes méret és Egyedi méret UTC naponként.",
+    "totalSize": "Teljes méret",
+    "uniqueSize": "Egyedi méret",
+    "torrents": "Torrentek",
+    "noValue": "Nincs érték",
+    "empty": "Ebben az időszakban a qui nem tárolt könyvtárméretet.",
+    "gapNote": "Az Egyedi méret vonalában a rés olyan nap, amikor nem készült el másolatcsoport-építés."
+  }
+}

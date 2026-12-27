@@ -1,0 +1,218 @@
+{
+  "indexerSheet": {
+    "backend": {
+      "prowlarr": "Prowlarr",
+      "native": "Natív",
+      "jackett": "Jackett"
+    }
+  },
+  "instanceSelector": {
+    "offline": "Offline"
+  },
+  "picker": {
+    "indexersTitle": "Átkeresendő indexelők",
+    "filter": "Szűrés",
+    "all": "Összes",
+    "none": "Nincs",
+    "done": "Kész",
+    "noMatch": "Nincs a szűrőnek megfelelő"
+  },
+  "form": {
+    "indexers": "Indexelők",
+    "indexerCount": "{{selected}}/{{total}}",
+    "removeParam": "{{label}} eltávolítása",
+    "clearFields": "Mezők törlése",
+    "clearQuery": "Keresőkifejezés törlése",
+    "recentSearches": "Legutóbbi keresések",
+    "noIndexersTitle": "Még nincs indexelő",
+    "noIndexersBody": "Adj hozzá indexelőt, hogy erről az oldalról kereshess benne.",
+    "noIndexersAction": "Indexelők hozzáadása",
+    "indexersFailed": "Nem sikerült betölteni az indexelőket",
+    "allOffTitle_one": "Az indexelőd ki van kapcsolva",
+    "allOffTitle_other": "Mind a(z) {{count}} indexelő ki van kapcsolva",
+    "allOffBody": "Kapcsolj be egy indexelőt, hogy erről az oldalról kereshess benne.",
+    "allOffAction": "Indexelők kezelése a Beállításokban"
+  },
+  "searchForm": {
+    "advanced": "Speciális",
+    "searching": "Keresés...",
+    "search": "Keresés",
+    "advancedNote": "Az azonosítók és számok pontossá teszik a keresést az ezt támogató indexelőkön.",
+    "searchType": "Keresés típusa",
+    "searchQuery": "Keresőkifejezés"
+  },
+  "searchTypes": {
+    "movies": {
+      "label": "Filmek",
+      "placeholder": "pl. \"Sample Movie 2024\", \"Another Film 1999\", \"tt1234567\""
+    },
+    "tv": {
+      "label": "TV",
+      "placeholder": "pl. \"Sample Show S01E01\", \"tvdb 123456\", \"Fictional Series S02\""
+    },
+    "music": {
+      "label": "Zene",
+      "placeholder": "pl. \"Example Artist – Example Album\", \"Sample Band – Debut EP\""
+    },
+    "books": {
+      "label": "Könyvek és képregények",
+      "placeholder": "pl. \"Example Book Title\", \"Fictional Series Book 1\""
+    },
+    "apps": {
+      "label": "Programok és játékok",
+      "placeholder": "pl. \"Sample OS ISO\", \"Example App 2025\""
+    },
+    "xxx": {
+      "label": "Felnőtt",
+      "placeholder": "Írj be egy konkrét felnőtt release nevet"
+    }
+  },
+  "advanced": {
+    "imdbId": {
+      "label": "IMDb-azonosító",
+      "placeholder": "tt1234567"
+    },
+    "tvdbId": {
+      "label": "TVDb-azonosító",
+      "placeholder": "12345"
+    },
+    "year": {
+      "label": "Év",
+      "placeholder": "2024"
+    },
+    "season": {
+      "label": "Évad",
+      "placeholder": "1"
+    },
+    "episode": {
+      "label": "Epizód",
+      "placeholder": "2"
+    },
+    "artist": {
+      "label": "Előadó",
+      "placeholder": "Nine Inch Nails"
+    },
+    "album": {
+      "label": "Album",
+      "placeholder": "The Fragile"
+    },
+    "limit": {
+      "label": "Limit",
+      "placeholder": "100"
+    },
+    "offset": {
+      "label": "Eltolás",
+      "placeholder": "0"
+    },
+    "paging": "Lapozás"
+  },
+  "results": {
+    "count_one": "{{count}} találat",
+    "count_other": "{{count}} találat",
+    "filteredCount_one": "{{count}} találatból {{shown}}",
+    "filteredCount_other": "{{count}} találatból {{shown}}",
+    "searching_one": "Keresés {{count}} indexelőn...",
+    "searching_other": "Keresés {{count}} indexelőn...",
+    "filterPlaceholder": "Találatok szűrése...",
+    "clearFilters": "Szűrők törlése",
+    "noMatches": "Egy találat sem felel meg a szűrőknek.",
+    "cachedSummary": "Gyorsítótárazva: {{cached}} · Lejár: {{expires}}",
+    "cachedAgo": "Gyorsítótárazva · {{age}}",
+    "live": "Élő",
+    "partial": "Hiányos",
+    "partialHint": "Néhány indexelő nem válaszolt. Frissíts az újbóli lekérdezéshez.",
+    "refresh": "Frissítés",
+    "refreshFromIndexers": "Frissítés az indexelőkről",
+    "showMore": "Több megjelenítése",
+    "shownOf": "{{total}} találatból {{shown}} látható",
+    "categoryFallback": "{{id}} kategória",
+    "noResults": "Nincs találat",
+    "noResultsFor": "Nincs találat erre: \"{{query}}\"",
+    "noResultsHint": "Ellenőrizd a helyesírást, válassz más keresési típust, vagy keress több indexelőn.",
+    "searchAllIndexers": "Keresés minden indexelőn",
+    "failed": "A keresés nem sikerült",
+    "retry": "Próbáld újra",
+    "idleTitle": "Keresés az indexelőidben",
+    "idleHint": "Írj be egy címet, IMDb-azonosítót (pl. tt1234567) vagy TVDb-azonosítót (pl. tvdb 123456).",
+    "free": "Ingyenes",
+    "progress_one": "{{count}} indexelőből {{answered}} válaszolt",
+    "progress_other": "{{count}} indexelőből {{answered}} válaszolt",
+    "waitingOn": "Várakozás erre:",
+    "waitingMore": "+{{count}} további",
+    "waitQueued": "sorban áll",
+    "waitRateLimited": "korlátozva, még {{time}}",
+    "partialNamed_one": "{{count}} indexelő nem válaszolt:",
+    "partialNamed_other": "{{count}} indexelő nem válaszolt:",
+    "retryMissing_one": "Újbóli lekérdezés",
+    "retryMissing_other": "Ennek a(z) {{count}} indexelőnek az újbóli lekérdezése",
+    "refreshCooldownIn": "Újrafrissítés {{seconds}} mp múlva",
+    "retryMissingShort": "Újrakérdezés"
+  },
+  "facets": {
+    "collection": "Szolgáltatás",
+    "normal": "Normál"
+  },
+  "sort": {
+    "label": "Rendezés",
+    "seeders": "Legtöbb seeder",
+    "newest": "Legújabb",
+    "oldest": "Legrégebbi",
+    "largest": "Legnagyobb",
+    "smallest": "Legkisebb",
+    "title": "Cím A–Z",
+    "indexer": "Indexelő A–Z"
+  },
+  "columns": {
+    "age": "Kor"
+  },
+  "row": {
+    "add": "Hozzáadás",
+    "addTo": "Hozzáadás ide",
+    "more": "További műveletek",
+    "openIndexer": "Megnyitás az indexelőn",
+    "copyTitle": "Cím másolása",
+    "discount": "{{percent}}%",
+    "upload": "{{factor}}× feltöltés",
+    "addedTo": "Hozzáadva ide: {{name}}"
+  },
+  "bulk": {
+    "label": "Kijelölt találatok",
+    "selected_one": "{{count}} kiválasztva",
+    "selected_other": "{{count}} kiválasztva",
+    "selectShown": "Minden látható kijelölése",
+    "addCount_one": "{{count}} hozzáadása",
+    "addCount_other": "{{count}} hozzáadása",
+    "addCountTo_one": "{{count}} hozzáadása ide: {{name}}",
+    "addCountTo_other": "{{count}} hozzáadása ide: {{name}}"
+  },
+  "historyMeta": "{{type}} · {{count}} találat · {{timestamp}}",
+  "table": {
+    "title": "Cím",
+    "indexer": "Indexelő",
+    "size": "Méret",
+    "seeders": "Seederek",
+    "leechers": "Leecherek",
+    "category": "Kategória",
+    "source": "Forrás",
+    "group": "Csoport",
+    "freeleech": "Freeleech",
+    "actions": "Műveletek",
+    "downloadTorrent": ".torrent letöltése"
+  },
+  "refreshDialog": {
+    "title": "Megkerülöd a gyorsítótárat?",
+    "description": "A kérés közvetlenül minden kiválasztott indexelőhöz megy. Ritkán használd, hogy elkerüld a korlátozást. Rövid várakozás után újra frissíthetsz.",
+    "refreshNow": "Frissítés most"
+  },
+  "cache": {
+    "cacheAndLive": "Gyorsítótár + élő"
+  },
+  "card": {
+    "addToNamed": "Hozzáadás ide: {{name}}"
+  },
+  "toast": {
+    "noDownloadUrl": "Ehhez a találathoz nincs letöltési URL",
+    "invalidProtocol": "Érvénytelen URL-protokoll",
+    "invalidUrl": "Érvénytelen URL-formátum"
+  }
+}

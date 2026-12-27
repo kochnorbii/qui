@@ -12,6 +12,7 @@ const localeRules = {
   ko: { hasOne: false },
   "pt-BR": {},
   ca: {},
+  hu: {},
   cs: { pluralForms: { few: "required", many: "optional" } },
   uk: { pluralForms: { few: "required", many: "required" } },
   "zh-CN": { hasOne: false, cjk: true },

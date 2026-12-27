@@ -1,0 +1,122 @@
+{
+  "options": {
+    "days": "Napok a megosztás végéig",
+    "daysInvalid": "Egész számú napot adj meg, legalább 1-et.",
+    "endAtFirstDownload": "Befejezés az első teljes letöltéskor",
+    "endAtFirstDownloadDescription": "A megosztás véget ér, amint egy kliensnek megvan minden fájl.",
+    "firstDownloaderOnly": "Csak az első letöltő",
+    "firstDownloaderOnlyDescription": "Be: csak az első letöltő cím kapja meg a tiédet, így egy mögötte lévő két kliens mindkettő. Ki: a címzettek egymás címét is megkapják, és egymástól is tölthetnek.",
+    "firstDownloaderOnlyUnavailable": "Külső trackerrel nem elérhető: a qui nem látja a bejelentkezéseket."
+  },
+  "settings": {
+    "title": "Megosztások",
+    "description": "A megosztás egy torrent fájljait adja át valakinek, akinek a kliensét nem a qui kezeli. A megosztó tracker segít a kliensének megtalálni a tiédet.",
+    "loadFailed": "Nem sikerült betölteni a megosztás beállításait",
+    "save": "Mentés",
+    "saved": "A megosztás beállításai elmentve",
+    "saveFailed": "Nem sikerült menteni a megosztás beállításait",
+    "inUse": {
+      "own": "Az új megosztások a qui trackerét használják.",
+      "outside": "Az új megosztások a külső trackert használják.",
+      "none": "Nincs tracker beállítva, ezért nem indítható megosztás."
+    },
+    "tracker": {
+      "heading": "Megosztó tracker",
+      "own": "A qui saját trackere",
+      "ownDescription": "A qui csak futó megosztás alatt figyel a saját portján, és csak aktív megosztásokra válaszol.",
+      "outside": "Külső tracker",
+      "outsideDescription": "Nyilvános cím nélküli quihoz. Ilyenkor a qui nem lát bejelentkezéseket: a címlista és az első letöltéskori befejezés csak amennyire lehet, a zárolás pedig nem elérhető.",
+      "port": "Port",
+      "publicAddress": "Nyilvános cím",
+      "publicAddressDescription": "Az URL, amelyen az internet eléri ezt a portot, előtte HTTPS-hez proxyval. Minden megosztás .torrent fájlja ezt tartalmazza, ezért a módosítás megvárja, amíg a qui trackerén futó megosztások véget érnek.",
+      "trustedProxies": "Megbízható proxyk",
+      "trustedProxiesDescription": "Csak a proxyk címeit vagy CIDR-tartományait add meg, ne a kliensek hálózatait, soronként egyet. A qui csak ezektől a proxyktól olvassa a továbbított kliens címet.",
+      "trackerUrl": "Tracker URL",
+      "trackerUrlDescription": "http, https vagy udp announce URL.",
+      "publicAddressPlaceholder": "https://share.example.com",
+      "trackerUrlPlaceholder": "udp://tracker.example.org:1337/announce"
+    },
+    "limits": {
+      "heading": "Korlátok",
+      "maxActive": "Aktív megosztások",
+      "peersPerShare": "Partnerek megosztásonként"
+    },
+    "defaults": {
+      "heading": "Új megosztás alapértékei",
+      "description": "A megosztás párbeszédablaka ezekkel az értékekkel indul."
+    }
+  },
+  "dialog": {
+    "title": "Megosztás valakivel",
+    "description_one": "Add át {{name}} fájljait valakinek, akinek a kliensét nem a qui kezeli.",
+    "description_other": "Add át {{count}} torrent fájljait valakinek, akinek a kliensét nem a qui kezeli. Minden torrent külön megosztást kap.",
+    "cancel": "Mégse",
+    "done": "Kész",
+    "warning": "A barátod látja a kliensed IP-címét. Bárki, akinél megvan a .torrent, letölthet, amíg a megosztás tart.",
+    "refused": "Nincs megosztva",
+    "refusedEntry": "{{name}}: {{reason}}",
+    "tracker": {
+      "label": "Megosztó tracker",
+      "settings": "Megosztási beállítások",
+      "own": "A qui trackere itt: {{address}}",
+      "outside": "Külső tracker: {{url}}"
+    },
+    "result": {
+      "description_one": "Küldd el a .torrentet és az üzenetet a barátodnak a saját csevegésedben. A qui nem tárol letöltési linket.",
+      "description_other": "Küldd el a .torrenteket és az üzeneteiket a barátodnak a saját csevegésedben. A qui nem tárol letöltési linket.",
+      "torrent": ".torrent",
+      "copyMessage": "Üzenet másolása",
+      "copied": "Üzenet másolva",
+      "copyFailed": "Nem sikerült másolni az üzenetet"
+    },
+    "create_one": "Megosztás létrehozása",
+    "create_other": "{{count}} megosztás létrehozása"
+  },
+  "message": {
+    "intro": "Megosztom veled ezt: \"{{name}}\" ({{size}}). Nyisd meg a mellékelt .torrent fájlt egy BitTorrent-kliensben (például qBittorrent, Transmission vagy Deluge), hogy letöltsd tőlem. {{date}} után nem működik.",
+    "endAtFirstDownload": "Akkor is megszűnik, ha egy letöltés befejeződik, ezért hagyd nyitva a klienst, amíg kész."
+  },
+  "tab": {
+    "description": "Torrentek, amelyeket olyannak adsz, akinek a kliensét nem a qui kezeli.",
+    "empty": "Még nincs megosztás.",
+    "endedStay": "A lezárt megosztások 30 napig maradnak a listában.",
+    "unknownInstance": "{{id}} példány",
+    "endsAt": "Vége: {{date}}",
+    "endedAt": "Véget ért: {{date}}",
+    "progress": "Letöltve: {{percent}}",
+    "progressLabel": "Letöltés folyamata",
+    "sent": "Elküldve: {{size}}",
+    "announced": "Bejelentkezett címek",
+    "connectedPeers": "Kapcsolódott partnerek",
+    "noPeers": "Még nincs",
+    "unlock": "Zár feloldása",
+    "stop": "Leállítás…",
+    "remove": "Eltávolítás",
+    "state": {
+      "active": "Aktív",
+      "ending": "Lezárás",
+      "ended": "Véget ért",
+      "unknown": "Ismeretlen"
+    },
+    "endReason": {
+      "downloaded": "A címzettnek megvannak a fájlok.",
+      "expired": "A megosztás lejárt.",
+      "stopped": "A felhasználó leállította.",
+      "torrent_deleted": "A torrentet törölték.",
+      "torrent_moved": "A torrentet áthelyezték.",
+      "files_renamed": "A torrent fájljait átnevezték.",
+      "share_torrent_gone": "A megosztó torrent eltűnt a kliensből."
+    },
+    "emptyHow": "Jelölj ki torrenteket a torrentlistában, és válaszd a Megosztást.",
+    "stopConfirm": {
+      "title": "Leállítod a megosztást?",
+      "description": "A címzett ezen a megosztáson keresztül nem tudja tovább letölteni: {{name}}. A leállított megosztás nem indul újra.",
+      "confirm": "Megosztás leállítása"
+    },
+    "failed": {
+      "unlock": "Nem sikerült feloldani a megosztást",
+      "stop": "Nem sikerült leállítani a megosztást",
+      "remove": "Nem sikerült eltávolítani a megosztást"
+    }
+  }
+}

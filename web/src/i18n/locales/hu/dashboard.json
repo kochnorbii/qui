@@ -1,0 +1,227 @@
+{
+  "title": "Áttekintés",
+  "description": "Az összes qBittorrent-példányod áttekintése",
+  "stream": {
+    "day": "24 ó",
+    "live": "Élő",
+    "noHistory": "Az elmúlt 24 órában egyik példány sem rögzített adatforgalmat. Az Élő nézet az oldal nyitva tartása alatt mutatja a sebességet.",
+    "uploadSpeed": "Feltöltési sebesség",
+    "downloadSpeed": "Letöltési sebesség",
+    "dayUploaded": "{{size}} feltöltve 24 óra alatt, {{percent}} cross-seedből",
+    "dayDownloaded": "{{size}} letöltve 24 óra alatt",
+    "liveSeeding": "Seedelés: {{seeding}} · Partnerek: {{peers}}",
+    "liveDownloading": "Letöltés: {{downloading}} · Hátravan: {{size}}",
+    "peakHour": "Legforgalmasabb óra: {{size}}",
+    "peakSpeed": "Csúcs: {{speed}}",
+    "dayLabel": "Az összes példány feltöltése és letöltése az elmúlt 24 óra mindegyikében",
+    "liveLabel": "Az összes példány feltöltési és letöltési sebessége az elmúlt 3 percben",
+    "liveStart": "3 perce",
+    "now": "Most",
+    "loadError": "Nem sikerült betölteni az előzményeket: {{message}}"
+  },
+  "instances": {
+    "title": "Példányok",
+    "instance": "Példány",
+    "uploaded24h": "Feltöltve, 24 óra",
+    "upload": "Feltöltés",
+    "download": "Letöltés",
+    "torrents": "Torrentek",
+    "issues": "Problémák",
+    "noIssues": "Nincs",
+    "loading": "Betöltés",
+    "expandAll": "Összes kinyitása",
+    "collapseAll": "Összes összecsukása",
+    "altSpeedOff": "Az alternatív sebességkorlátok ki vannak kapcsolva",
+    "altSpeedTurnOn": "Alternatív sebességkorlátok bekapcsolása",
+    "altSpeedTurnOff": "Alternatív sebességkorlátok kikapcsolása",
+    "streamStatus": {
+      "cached": "Frissítés közben a gyorsítótárazott áttekintés látható",
+      "error": "Adatfolyam-hiba; tartalék frissítés használata"
+    }
+  },
+  "offline": {
+    "password": "Offline: a quinak újra szüksége van a példány jelszavára",
+    "cause": "Offline: {{cause}}",
+    "noAnswer": "Offline: a qBittorrent nem válaszol",
+    "hidden": "Offline. Az inkognitó mód elrejti az okot."
+  },
+  "issues": {
+    "unregistered_one": "{{count}} nem regisztrált",
+    "unregistered_other": "{{count}} nem regisztrált",
+    "tracker_down_one": "{{count}} tracker nem elérhető",
+    "tracker_down_other": "{{count}} tracker nem elérhető",
+    "tracker_error_one": "{{count}} trackerhiba",
+    "tracker_error_other": "{{count}} trackerhiba",
+    "errored_one": "{{count}} hiba",
+    "errored_other": "{{count}} hiba",
+    "opensList": "Megnyitja a torrentlistát ezekre a torrentekre szűrve"
+  },
+  "details": {
+    "host": "Gazdagép",
+    "torrents": "Torrentek",
+    "active": "Aktív",
+    "downloading": "Letöltés alatt",
+    "seeding": "Seedelés",
+    "size": "Méret",
+    "freeSpace": "Szabad hely (alapértelmezett útvonal)",
+    "peers": "Partnerek",
+    "uptime": "Futási idő",
+    "version": "qBittorrent",
+    "libtorrent": "libtorrent",
+    "connection": "Kapcsolat",
+    "externalAddresses": "Külső címek",
+    "unknown": "Ismeretlen",
+    "last24h": "Elmúlt 24 óra",
+    "allTime": "Teljes idő",
+    "uploaded": "Feltöltve",
+    "downloaded": "Letöltve",
+    "ratio": "arány: {{ratio}}",
+    "uploadSpeed": "Feltöltési sebesség",
+    "downloadSpeed": "Letöltési sebesség",
+    "chartLabel": "A(z) {{name}} feltöltése és letöltése az elmúlt 24 óra mindegyikében",
+    "altSpeed": "Alternatív sebességkorlátok",
+    "altSpeedOn": "Az alternatív sebességkorlátok be vannak kapcsolva",
+    "addTorrent": "Torrent hozzáadása",
+    "openTorrents": "Torrentek megnyitása",
+    "openSettings": "Példány beállításainak megnyitása"
+  },
+  "connection": {
+    "connected": "Elérhető",
+    "firewalled": "Tűzfal mögött",
+    "disconnected": "Lecsatlakozva",
+    "other": "Egyéb"
+  },
+  "trackers": {
+    "title": "Legnagyobb trackerek, elmúlt 24 óra",
+    "statistics": "Statisztika",
+    "empty": "Az elmúlt 24 órában nem volt feltöltés."
+  },
+  "attention": {
+    "title": "Figyelmet igényel",
+    "offline": "{{name}} offline",
+    "lowDisk": "{{name}}: {{free}} szabad",
+    "firewalled": "{{name}} tűzfal mögött van"
+  },
+  "storage": {
+    "title": "Tárhely",
+    "help": "Itt egy vagy több sáv becslés. Ha a qui nem tudja beolvasni egy példány lemezét, a kitöltött rész a torrentjeit, az üres rész a szabad helyet mutatja. A valós lemezhasználathoz engedélyezd a helyi fájlelérést, vagy állíts be SSH-hozzáférést a példány beállításaiban.",
+    "free": "{{size}} szabad"
+  },
+  "library": {
+    "title": "Könyvtár",
+    "torrents": "Torrentek",
+    "totalSize": "Teljes méret",
+    "seedingSize": "Seedelt méret",
+    "instances": "Csatlakoztatott példányok",
+    "allTime": "Teljes idő",
+    "uploaded": "Feltöltve",
+    "downloaded": "Letöltve",
+    "ratio": "Arány"
+  },
+  "uniqueSize": {
+    "calculating": "számítás",
+    "calculatingTooltip": "A qui a fájllistákat olvassa, hogy megtalálja az egyes release-ek másolatait. Amíg nem végez, ez a méret minden összelinkelt cross-seedet teljes egészében számol."
+  },
+  "quickActions": {
+    "addTorrent": "Torrent hozzáadása",
+    "addTo": "Hozzáadás ide: {{name}}"
+  },
+  "addInstance": "Példány hozzáadása",
+  "emptyState": {
+    "noInstances": "Nincs beállított példány",
+    "getStarted": "Kezdéshez add hozzá az első qBittorrent-példányodat",
+    "allDisabled": "Minden példány le van tiltva",
+    "enableInstance": "Az áttekintés statisztikáihoz engedélyezz egy példányt a Beállítások → Példányok menüben.",
+    "enableAction": "Példány beállításainak megnyitása"
+  },
+  "layout": {
+    "edit": "Elrendezés szerkesztése",
+    "editing": "Elrendezés szerkesztése folyamatban",
+    "dockLabel": "Az áttekintés elrendezésének vezérlői",
+    "columnsLabel": "Oszlopelrendezés",
+    "columns": {
+      "one": "1 oszlop",
+      "two": "2 oszlop",
+      "three": "3 oszlop"
+    },
+    "presets": {
+      "button": "Sablonok",
+      "title": "Kezdő elrendezések",
+      "default": {
+        "title": "Alapértelmezett",
+        "description": "Fő kártyák balra, oldalpanelek tömörítve jobbra"
+      },
+      "instancesFirst": {
+        "title": "Példányok elöl",
+        "description": "Értesítések és példányok felül teljes szélességben, alatta a statisztikák megosztva"
+      },
+      "threeColumn": {
+        "title": "3 oszlopos áttekintés",
+        "description": "Könyvtársáv felül, alatta három oszlop"
+      },
+      "calmFocus": {
+        "title": "Minimalista",
+        "description": "Egy oszlop, csak a sebesség és a példányok"
+      }
+    },
+    "cardsButton": "Kártyák",
+    "newCard": "Új",
+    "shelfTitle": "Válassz egy kártyát a visszaállításhoz",
+    "shelfAllPlaced": "Minden kártya kint van az áttekintésen",
+    "shelfEmptyHint": "Bármelyik kártyát elrejtheted a fejlécéből. A későbbi frissítésekben érkező új áttekintés-kártyák itt jelennek meg.",
+    "closeShelf": "Kártyapolc bezárása",
+    "emptySaveHint": "Az elrendezés mentéséhez adj hozzá legalább egy kártyát.",
+    "reset": "Alapértelmezés visszaállítása",
+    "cancel": "Mégse",
+    "done": "Kész",
+    "savedToast": "Az áttekintés elrendezése elmentve",
+    "resizeSplit": "Oszlopelválasztó átméretezése",
+    "autoHides": "Üresen automatikusan elrejtődik",
+    "dragCard": "{{card}} húzása",
+    "moveToZone": "{{card}} áthelyezése másik szakaszba",
+    "moveToZoneShort": "Áthelyezés szakaszba",
+    "moveUp": "{{card}} mozgatása fel",
+    "moveDown": "{{card}} mozgatása le",
+    "hideCard": "{{card}} elrejtése",
+    "hideCardShort": "Kártya elrejtése",
+    "chartHeight": {
+      "label": "Diagram magassága",
+      "compact": "S",
+      "standard": "M",
+      "tall": "L"
+    },
+    "cards": {
+      "speed-chart": "Sebesség és diagram",
+      "instances": "Példányok",
+      "top-trackers": "Legnagyobb trackerek, elmúlt 24 óra",
+      "needs-attention": "Figyelmet igényel",
+      "storage": "Tárhely",
+      "library": "Könyvtár"
+    },
+    "zones": {
+      "top": "Felül, teljes szélességben",
+      "col1": "Fő oszlop",
+      "col2": "Oldaloszlop",
+      "col3": "Harmadik oszlop",
+      "bottom": "Alul, teljes szélességben"
+    },
+    "emptyZone": {
+      "top": "Húzz ide egy kártyát a felső, teljes szélességű szakaszhoz",
+      "col1": "Húzd a kártyákat a fő oszlopba",
+      "col2": "Húzd a kártyákat az oldaloszlopba",
+      "col3": "Húzd a kártyákat a harmadik oszlopba",
+      "bottom": "Húzz ide egy kártyát az alsó, teljes szélességű szakaszhoz"
+    },
+    "emptyHints": {
+      "needs-attention": "Most minden rendben. Csak akkor látszik, ha van riasztás.",
+      "storage": "Akkor látszik, ha a példányok jelentik a szabad helyet.",
+      "top-trackers": "Akkor látszik, ha van 24 órás feltöltési előzmény."
+    }
+  },
+  "featureNotice": {
+    "dashboardLayout": {
+      "title": "Szabd testre az áttekintést",
+      "description": "Rendezd át vagy rejtsd el a kártyákat, és válassz 1–3 oszlopot. Minden megjelenítési profil a saját elrendezését tartja meg."
+    }
+  }
+}

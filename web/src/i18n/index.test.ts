@@ -70,6 +70,7 @@ describe("browser language detection", () => {
     ["zh-SG", "zh-CN"],
     ["zh", "zh-CN"],
     ["pt-PT", "pt-BR"],
+    ["hu-HU", "hu"],
     ["fr-FR", "fr"],
     ["en-US", "en"],
     ["sv-SE", "en"],
