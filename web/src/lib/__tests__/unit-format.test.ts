@@ -157,7 +157,7 @@ describe("the cached join template", () => {
       { eager: true, import: "default" }
     )
     const paths = Object.keys(locales)
-    expect(paths.length).toBe(11)
+    expect(paths.length).toBe(12)
     for (const [path, common] of Object.entries(locales)) {
       expect(common.dataUnits.valueWithUnit, path).toContain("{{value}}")
       expect(common.dataUnits.valueWithUnit, path).toContain("{{unit}}")
